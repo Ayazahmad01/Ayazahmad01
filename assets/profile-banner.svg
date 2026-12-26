@@ -34,6 +34,11 @@
       <path d="M37.5 212h11M43 206.5c-2 3-2 8 0 11m0-11c2 3 2 8 0 11"/>
     </g>
     <text x="56" y="216" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing="1.9" fill="#6e5631">AYAZAHMAD.DEV</text>
+    <g fill="none" stroke="#77603b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="242" y="207" width="14" height="10" rx="1.5"/>
+      <path d="m242.8 208 6.2 4.5 6.2-4.5"/>
+    </g>
+    <text x="263" y="216" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#6e5631">admin@ayazahmad.dev</text>
     <!-- Original monogram, drawn rather than relying on a decorative font. -->
     <path d="M789 163 835 64 881 163M807 126h56" fill="none" stroke="#23343b" stroke-width="5.7" stroke-linecap="square" stroke-linejoin="miter"/>
     <path d="M844 163 890 64 936 163M862 126h56" fill="none" stroke="url(#brass)" stroke-width="5.4" stroke-linecap="square" stroke-linejoin="miter"/>
