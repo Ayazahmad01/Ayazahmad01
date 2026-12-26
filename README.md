@@ -51,6 +51,18 @@ I also share practical builds and lessons through the AWS Builder Community, inc
 - **AWS Builder Community** — hands-on cloud and AI development challenges and community recognition.
 - **BS Computer Science, UET Peshawar** — software engineering, machine learning, algorithms, databases and mobile application development.
 
+## Achievements & recognition
+
+- **Best Use of Gemini API**, MLH × CNP Hack Day 2026 — LiquidityLens team award.
+- **Honhaar Merit Scholarship** — academic recognition.
+- **Supervised Machine Learning**, DeepLearning.AI / Stanford Online (Coursera).
+- **Data Science Job Simulation**, British Airways / Forage.
+- **Introduction to Cybersecurity**, Cisco Networking Academy.
+- **College Ambassador**, Techfest, IIT Bombay.
+- **GitHub achievements:** [Pull Shark and YOLO](https://github.com/Ayazahmad01?tab=achievements) (earned badges displayed on GitHub).
+
+[View awards and credentials on my portfolio](https://ayazahmad.dev/#certificates).
+
 ## Currently exploring
 
 - Reliable multi-agent workflows and evaluation.
