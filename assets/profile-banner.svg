@@ -1,13 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
-<title id="title">Ayaz Ahmad — AI/ML Engineering and Agent Development</title>
-<desc id="desc">Minimal navy and champagne developer profile header.</desc>
-<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#213447"/></linearGradient><linearGradient id="line"><stop stop-color="#d7b77d"/><stop offset="1" stop-color="#f3e5c8"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 L 0 0 0 30" fill="none" stroke="#96a5b7" stroke-opacity=".10"/></pattern></defs>
-<rect width="1000" height="220" rx="16" fill="url(#bg)"/><rect x="660" width="340" height="220" fill="url(#grid)" opacity=".7"/>
-<path d="M670 220 Q700 100 820 80 T1000 10 M710 220 Q740 122 848 101 T1000 50 M750 220 Q780 145 884 120 T1000 90" fill="none" stroke="#d7b77d" stroke-opacity=".48" stroke-width="1.5"/>
-<circle cx="820" cy="80" r="4" fill="#f3e5c8"/><circle cx="884" cy="120" r="3" fill="#f3e5c8"/>
-<rect x="48" y="37" width="48" height="3" rx="1.5" fill="url(#line)"/>
-<text x="48" y="63" fill="#d7b77d" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text>
-<text x="48" y="120" fill="#f7f9fc" font-family="Arial, sans-serif" font-size="53" font-weight="700" letter-spacing="-1">Ayaz Ahmad</text>
-<text x="50" y="157" fill="#d7e0e8" font-family="Arial, sans-serif" font-size="22">AI/ML Engineer &amp; AI Agent Developer</text>
-<text x="50" y="190" fill="#a9bacb" font-family="Arial, sans-serif" font-size="14" letter-spacing="1">PYTHON  /  MACHINE LEARNING  /  CLOUD  /  FULL-STACK</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="242" viewBox="0 0 1000 242" role="img" aria-labelledby="title desc">
+<title id="title">Ayaz Ahmad | AI/ML Engineer &amp; AI Agent Developer</title>
+<desc id="desc">Editorial engineering portfolio in slate and champagne, with a schematic of data, models and systems.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#182937"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9cadbb" stroke-width=".65" opacity=".20"/></pattern>
+  <clipPath id="frame"><rect width="1000" height="242" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="242" fill="url(#background)"/>
+  <rect x="626" width="374" height="242" fill="url(#grid)"/>
+  <path d="M0 0H1000" stroke="#d8c49c" stroke-width="2"/>
+  <path d="M626 26V216" stroke="#9aacbc" stroke-opacity=".36"/>
+  <path d="M44 43H81" stroke="#e1c493" stroke-width="2.5"/>
+  <text x="94" y="47" fill="#e5cfaa" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.5">ENGINEERING PROFILE</text>
+  <text x="42" y="108" fill="#f8fafb" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" letter-spacing="-2">Ayaz Ahmad</text>
+  <text x="45" y="146" fill="#e0e7ec" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400">AI/ML Engineer &amp; AI Agent Developer</text>
+  <text x="46" y="184" fill="#b3c2cc" font-family="Arial, Helvetica, sans-serif" font-size="15">Applied machine learning · Agentic systems · Cloud applications</text>
+  <text x="46" y="215" fill="#d9bd89" font-family="monospace" font-size="13" letter-spacing="1">AYAZAHMAD.DEV</text>
+  <text x="656" y="42" fill="#aebdcc" font-family="monospace" font-size="12" letter-spacing="1.1">ENGINEERING FOCUS</text>
+  <g fill="none" stroke="#94a7b7" stroke-width="1.5" stroke-opacity=".65">
+    <path d="M719 87H778V114H795"/>
+    <path d="M719 169H778V142H795"/>
+    <path d="M895 128H963"/>
+    <circle cx="778" cy="114" r="3" fill="#ddc28e" stroke="none"/>
+    <circle cx="778" cy="142" r="3" fill="#ddc28e" stroke="none"/>
+    <circle cx="963" cy="128" r="3" fill="#ddc28e" stroke="none"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14">
+    <rect x="655" y="65" width="100" height="45" rx="6" fill="#233847" stroke="#6f8292"/>
+    <circle cx="670" cy="87" r="3" fill="#ddc28e"/><text x="682" y="92" fill="#e7edf1">Data</text>
+    <rect x="655" y="147" width="100" height="45" rx="6" fill="#233847" stroke="#6f8292"/>
+    <circle cx="670" cy="169" r="3" fill="#ddc28e"/><text x="682" y="174" fill="#e7edf1">Models</text>
+    <rect x="795" y="102" width="100" height="52" rx="6" fill="#263c4a" stroke="#d8b67e" stroke-width="1.3"/>
+    <circle cx="810" cy="128" r="3" fill="#ddc28e"/><text x="822" y="133" fill="#f5e6cb">Systems</text>
+  </g>
+  <text x="656" y="216" fill="#b3c2cc" font-family="monospace" font-size="11" letter-spacing=".7">RESEARCH / BUILD / VERIFY</text>
+</g>
 </svg>
