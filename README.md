@@ -5,7 +5,7 @@
   <a href="https://github.com/users/Ayazahmad01/projects/5"><strong>Engineering Roadmap</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ayaz-ahmad-9b6043370/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0000-8651-2485"><strong>ORCID</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:itxazy01@gmail.com"><strong>Contact</strong></a>
+  <a href="mailto:admin@ayazahmad.dev"><strong>Contact</strong></a>
 </div>
 
 ## <img src="assets/icons/engineering.svg" width="20" height="20" alt=""> Engineering profile
@@ -83,5 +83,5 @@ Reliable multi-agent workflows and evaluation, practical LLM applications using 
 
 <div align="center">
   <strong>Open to AI/ML engineering, agent development and software engineering opportunities.</strong><br>
-  <a href="https://ayazahmad.dev">Explore my portfolio</a> &nbsp;·&nbsp; <a href="mailto:itxazy01@gmail.com">Get in touch</a>
+  <a href="https://ayazahmad.dev">Explore my portfolio</a> &nbsp;·&nbsp; <a href="mailto:admin@ayazahmad.dev">admin@ayazahmad.dev</a>
 </div>
