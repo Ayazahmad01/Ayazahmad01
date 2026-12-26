@@ -7,13 +7,13 @@
   <a href="mailto:itxazy01@gmail.com"><strong>Contact</strong></a>
 </div>
 
-## Engineering profile
+## <img src="assets/icons/engineering.svg" width="20" height="20" alt=""> Engineering profile
 
 I build AI/ML applications, multi-agent workflows and full-stack software, with an emphasis on understandable systems, reproducible experiments and practical outcomes. Based in Pakistan, I am pursuing a BS in Computer Science at the University of Engineering & Technology, Peshawar.
 
 **Focus areas:** Applied machine learning · Agent orchestration and evaluation · Cloud-native and mobile applications
 
-## Selected work
+## <img src="assets/icons/projects.svg" width="20" height="20" alt=""> Selected work
 
 Six projects spanning research, AI products, cloud deployment and mobile development.
 
@@ -26,7 +26,7 @@ Six projects spanning research, AI products, cloud deployment and mobile develop
 | **[LifeDrop](https://github.com/Ayazahmad01/LifeDrop)**<br>Mobile healthcare coordination | Android blood-donation coordination MVP: authentication, donor discovery, request tracking and privacy controls.<br><sub>Flutter · Dart · Supabase</sub> |
 | **[TF-IDF Distance Experiment](https://github.com/Ayazahmad01/Cosine_Dist_Experiment)**<br>Experimental ML research | Four distance metrics compared for sparse text classification using k-nearest neighbors.<br><sub>Python · scikit-learn · NumPy</sub> |
 
-## Research & technical writing
+## <img src="assets/icons/research.svg" width="20" height="20" alt=""> Research & technical writing
 
 **Performance Evaluation of Cosine Distance and Traditional Distance Metrics for TF-IDF-Based Text Classification**
 
@@ -36,7 +36,7 @@ A comparative study of cosine, Euclidean, Manhattan and Jaccard distances using 
 
 I also share practical builds through the AWS Builder Community, including [ScholarRaah's engineering walkthrough](https://builder.aws.com/project/3Nz4npTt77u1boYSFwL89OJcGb6/scholarraah-helping-students-turn-scholarship-requirements-into-a-clear-plan) and AI learning projects.
 
-## Technical toolkit
+## <img src="assets/icons/toolkit.svg" width="20" height="20" alt=""> Technical toolkit
 
 | Domain | Technologies & practices |
 | :--- | :--- |
@@ -46,7 +46,7 @@ I also share practical builds through the AWS Builder Community, including [Scho
 | Cloud & tooling | AWS Amplify, Amazon Bedrock, Git, GitHub, VS Code, Vercel, Cloudflare |
 | Engineering practices | Modular design, automated testing, source-grounded workflows, version control, documentation |
 
-## Experience & education
+## <img src="assets/icons/experience.svg" width="20" height="20" alt=""> Experience & education
 
 **Head of Media · Decentralized Era**  
 October 2026 – present  
@@ -62,7 +62,7 @@ Hands-on cloud and AI development challenges and community recognition.
 **BS Computer Science · UET Peshawar**  
 Software engineering, machine learning, algorithms, databases and mobile application development.
 
-## Recognition & credentials
+## <img src="assets/icons/recognition.svg" width="20" height="20" alt=""> Recognition & credentials
 
 - **Best Use of Gemini API**, MLH × CNP Hack Day 2026 — LiquidityLens team award.
 - **Honhaar Merit Scholarship** — academic recognition.
@@ -74,7 +74,7 @@ Software engineering, machine learning, algorithms, databases and mobile applica
 
 [Full awards and credentials](https://ayazahmad.dev/#certificates)
 
-## Current direction
+## <img src="assets/icons/direction.svg" width="20" height="20" alt=""> Current direction
 
 Reliable multi-agent workflows and evaluation, practical LLM applications using AWS and local models, and reproducible ML experiments with privacy-conscious software.
 
