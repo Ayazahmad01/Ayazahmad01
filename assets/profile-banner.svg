@@ -1,39 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="242" viewBox="0 0 1000 242" role="img" aria-labelledby="title desc">
-<title id="title">Ayaz Ahmad | AI/ML Engineer &amp; AI Agent Developer</title>
-<desc id="desc">Editorial engineering portfolio in slate and champagne, with a schematic of data, models and systems.</desc>
-<defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#182937"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9cadbb" stroke-width=".65" opacity=".20"/></pattern>
-  <clipPath id="frame"><rect width="1000" height="242" rx="12"/></clipPath>
-</defs>
-<g clip-path="url(#frame)">
-  <rect width="1000" height="242" fill="url(#background)"/>
-  <rect x="626" width="374" height="242" fill="url(#grid)"/>
-  <path d="M0 0H1000" stroke="#d8c49c" stroke-width="2"/>
-  <path d="M626 26V216" stroke="#9aacbc" stroke-opacity=".36"/>
-  <path d="M44 43H81" stroke="#e1c493" stroke-width="2.5"/>
-  <text x="94" y="47" fill="#e5cfaa" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.5">ENGINEERING PROFILE</text>
-  <text x="42" y="108" fill="#f8fafb" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" letter-spacing="-2">Ayaz Ahmad</text>
-  <text x="45" y="146" fill="#e0e7ec" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400">AI/ML Engineer &amp; AI Agent Developer</text>
-  <text x="46" y="184" fill="#b3c2cc" font-family="Arial, Helvetica, sans-serif" font-size="15">Applied machine learning · Agentic systems · Cloud applications</text>
-  <text x="46" y="215" fill="#d9bd89" font-family="monospace" font-size="13" letter-spacing="1">AYAZAHMAD.DEV</text>
-  <text x="656" y="42" fill="#aebdcc" font-family="monospace" font-size="12" letter-spacing="1.1">ENGINEERING FOCUS</text>
-  <g fill="none" stroke="#94a7b7" stroke-width="1.5" stroke-opacity=".65">
-    <path d="M719 87H778V114H795"/>
-    <path d="M719 169H778V142H795"/>
-    <path d="M895 128H963"/>
-    <circle cx="778" cy="114" r="3" fill="#ddc28e" stroke="none"/>
-    <circle cx="778" cy="142" r="3" fill="#ddc28e" stroke="none"/>
-    <circle cx="963" cy="128" r="3" fill="#ddc28e" stroke="none"/>
+  <title id="title">Ayaz Ahmad — AI/ML Engineer &amp; AI Agent Developer</title>
+  <desc id="desc">Minimal champagne and charcoal editorial portfolio cover, with an original geometric AA monogram.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fcfaf5"/>
+      <stop offset="1" stop-color="#efe8d8"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="242" rx="12"/></clipPath>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7d6234"/>
+      <stop offset="1" stop-color="#c9ac78"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="242" fill="url(#paper)"/>
+    <rect x="727" width="273" height="242" fill="#e9e0cf"/>
+    <path d="M727 0V242" stroke="#cfbf9f" stroke-width="1"/>
+    <path d="M0 3H1000" stroke="#aa8a53" stroke-width="3"/>
+    <path d="M35 30H65" stroke="#a0814b" stroke-linecap="round" stroke-width="2.5"/>
+    <text x="76" y="34" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12" letter-spacing="2.7" fill="#74623f">ENGINEERING PORTFOLIO</text>
+    <text x="35" y="103" font-size="61" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2.3" fill="#1b242b">Ayaz Ahmad</text>
+    <text x="38" y="139" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#39464b">AI/ML Engineer &amp; AI Agent Developer</text>
+    <path d="M38 159H687" stroke="#bfad8a" stroke-width="1"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="500" fill="#424e51">
+      <text x="38" y="185">Applied machine learning</text>
+      <circle cx="227" cy="180" r="2.5" fill="#a0814b"/>
+      <text x="241" y="185">Agentic systems</text>
+      <circle cx="372" cy="180" r="2.5" fill="#a0814b"/>
+      <text x="386" y="185">Cloud applications</text>
+    </g>
+    <g fill="none" stroke="#77603b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="43" cy="212" r="5.5"/>
+      <path d="M37.5 212h11M43 206.5c-2 3-2 8 0 11m0-11c2 3 2 8 0 11"/>
+    </g>
+    <text x="56" y="216" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing="1.9" fill="#6e5631">AYAZAHMAD.DEV</text>
+    <!-- Original monogram, drawn rather than relying on a decorative font. -->
+    <path d="M789 163 835 64 881 163M807 126h56" fill="none" stroke="#23343b" stroke-width="5.7" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M844 163 890 64 936 163M862 126h56" fill="none" stroke="url(#brass)" stroke-width="5.4" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M789 184H936" stroke="#bca77d" stroke-width="1"/>
+    <text x="862.5" y="205" text-anchor="middle" font-size="11.5" letter-spacing="2.4" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#66573b">RESEARCH · BUILD · VERIFY</text>
   </g>
-  <g font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14">
-    <rect x="655" y="65" width="100" height="45" rx="6" fill="#233847" stroke="#6f8292"/>
-    <circle cx="670" cy="87" r="3" fill="#ddc28e"/><text x="682" y="92" fill="#e7edf1">Data</text>
-    <rect x="655" y="147" width="100" height="45" rx="6" fill="#233847" stroke="#6f8292"/>
-    <circle cx="670" cy="169" r="3" fill="#ddc28e"/><text x="682" y="174" fill="#e7edf1">Models</text>
-    <rect x="795" y="102" width="100" height="52" rx="6" fill="#263c4a" stroke="#d8b67e" stroke-width="1.3"/>
-    <circle cx="810" cy="128" r="3" fill="#ddc28e"/><text x="822" y="133" fill="#f5e6cb">Systems</text>
-  </g>
-  <text x="656" y="216" fill="#b3c2cc" font-family="monospace" font-size="11" letter-spacing=".7">RESEARCH / BUILD / VERIFY</text>
-</g>
 </svg>
