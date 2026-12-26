@@ -2,6 +2,7 @@
   <img src="assets/profile-banner.svg" alt="Ayaz Ahmad — AI/ML Engineer and AI Agent Developer" width="100%">
   <br>
   <a href="https://ayazahmad.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/users/Ayazahmad01/projects/5"><strong>Engineering Roadmap</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ayaz-ahmad-9b6043370/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0000-8651-2485"><strong>ORCID</strong></a> &nbsp;·&nbsp;
   <a href="mailto:itxazy01@gmail.com"><strong>Contact</strong></a>
